@@ -1,0 +1,134 @@
+JAVASCRIPT CODE FOR E-COMMERCE WEB
+
+
+
+
+// Product Data
+
+const products = [
+  {
+    id:1,
+    name:"Wireless Earbuds",
+    category:"Electronics",
+    price:1299,
+    emoji:"🎧"
+  },
+
+  {
+    id:2,
+    name:"Smart Watch",
+    category:"Electronics",
+    price:2499,
+    emoji:"⌚"
+  },
+
+  {
+    id:3,
+    name:"Sneakers",
+    category:"Fashion",
+    price:1499,
+    emoji:"👟"
+  },
+
+  {
+    id:4,
+    name:"Football",
+    category:"Sports",
+    price:699,
+    emoji:"⚽"
+  }
+];
+
+// Cart
+
+let cart = [];
+
+// Render Products
+
+function renderProducts(){
+
+  const grid = document.getElementById('products-grid');
+
+  grid.innerHTML = '';
+
+  products.forEach(product => {
+
+    grid.innerHTML += `
+    
+      <div class="col-md-3">
+
+        <div class="product-card">
+
+          <div class="product-img">
+            ${product.emoji}
+          </div>
+
+          <div class="product-body">
+
+            <div class="product-category">
+              ${product.category}
+            </div>
+
+            <div class="product-name">
+              ${product.name}
+            </div>
+
+            <div class="product-price">
+              ₹${product.price}
+            </div>
+
+            <button class="btn-add-cart"
+              onclick="addToCart(${product.id})">
+
+              Add to Cart
+
+            </button>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    `;
+  });
+}
+
+// Add To Cart
+
+function addToCart(id){
+
+  const product = products.find(p => p.id === id);
+
+  cart.push(product);
+
+  updateCart();
+
+  showToast(product.name + ' added to cart');
+}
+
+// Update Cart
+
+function updateCart(){
+
+  document.getElementById('cart-count').innerText = cart.length;
+}
+
+// Toast
+
+function showToast(message){
+
+  const toast = document.getElementById('toast');
+
+  document.getElementById('toast-msg').innerText = message;
+
+  toast.classList.add('show');
+
+  setTimeout(() => {
+    toast.classList.remove('show');
+  },2000);
+}
+
+// Initial Load
+
+renderProducts();

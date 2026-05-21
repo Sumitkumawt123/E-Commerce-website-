@@ -1,0 +1,200 @@
+CSS CODE FOR E-COMMERCE WEB PAGE
+
+:root {
+  --primary: #1a1a2e;
+  --accent: #e94560;
+  --light-bg: #f8f4f0;
+  --card-bg: #ffffff;
+  --text-dark: #1a1a2e;
+  --text-muted: #6c757d;
+  --radius: 14px;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--light-bg);
+  color:var(--text-dark);
+}
+
+/* Navbar */
+
+.navbar{
+  background:var(--primary);
+  padding:14px 0;
+}
+
+.navbar-brand{
+  color:#fff !important;
+  font-size:1.7rem;
+  font-family:'Playfair Display',serif;
+}
+
+.navbar-brand span{
+  color:var(--accent);
+}
+
+.nav-link{
+  color:#fff !important;
+}
+
+.cart-btn{
+  background:var(--accent);
+  color:#fff;
+  border:none;
+  border-radius:50px;
+  padding:10px 20px;
+  position:relative;
+}
+
+#cart-count{
+  position:absolute;
+  top:-5px;
+  right:-8px;
+  background:#fff;
+  color:var(--accent);
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:12px;
+}
+
+/* Promo Strip */
+
+.promo-strip{
+  background:var(--accent);
+  color:#fff;
+  text-align:center;
+  padding:10px;
+}
+
+/* Hero */
+
+.hero{
+  background:linear-gradient(135deg,#1a1a2e,#0f3460);
+  color:#fff;
+  padding:100px 0;
+}
+
+.hero-tag{
+  display:inline-block;
+  background:rgba(233,69,96,0.2);
+  padding:5px 15px;
+  border-radius:50px;
+  margin-bottom:20px;
+}
+
+.hero h1{
+  font-size:4rem;
+  font-family:'Playfair Display',serif;
+}
+
+.hero h1 span{
+  color:var(--accent);
+}
+
+.hero p{
+  margin:20px 0;
+}
+
+.btn-hero-primary{
+  background:var(--accent);
+  color:#fff;
+  padding:12px 30px;
+  border-radius:50px;
+  text-decoration:none;
+}
+
+.hero-img-box{
+  background:rgba(255,255,255,0.1);
+  border-radius:20px;
+  min-height:300px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:6rem;
+}
+
+/* Section */
+
+.section-title{
+  font-size:2rem;
+  font-family:'Playfair Display',serif;
+}
+
+/* Product Card */
+
+.product-card{
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid #eee;
+  transition:0.3s;
+}
+
+.product-card:hover{
+  transform:translateY(-5px);
+}
+
+.product-img{
+  height:220px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:5rem;
+  background:#f1f1f1;
+}
+
+.product-body{
+  padding:20px;
+}
+
+.product-category{
+  color:var(--accent);
+  font-size:13px;
+}
+
+.product-name{
+  font-weight:600;
+  margin:10px 0;
+}
+
+.product-price{
+  font-size:20px;
+  font-weight:bold;
+}
+
+.btn-add-cart{
+  width:100%;
+  margin-top:15px;
+  background:var(--primary);
+  color:#fff;
+  border:none;
+  padding:10px;
+  border-radius:8px;
+}
+
+/* Toast */
+
+#toast{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  background:#1a1a2e;
+  color:#fff;
+  padding:12px 20px;
+  border-radius:10px;
+  display:none;
+}
+
+#toast.show{
+  display:block;
+}
